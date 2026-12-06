@@ -15,4 +15,5 @@ Plain static files, no build step:
 The privacy policy says the site has no cookies, analytics or third-party requests. Keep it true: don't add
 hosted fonts, embeds or scripts from other sites without updating the policy.
 
-Preview locally: `uv run python -m http.server 8765`, then open <http://127.0.0.1:8765/>.
+Preview locally: `uv run python tools/preview.py`, then open <http://127.0.0.1:8765/>. It serves clean URLs
+(`/privacy`) and the 404 page the way GitHub Pages does.
