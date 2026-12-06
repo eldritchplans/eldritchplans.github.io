@@ -1,0 +1,91 @@
+/* Eldritch Plans: paper, ink and green; IM Fell English SC for the name and headings. */
+@font-face {
+  font-family: "IM Fell English SC";
+  src: url("fonts/im-fell-english-sc.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+:root {
+  --paper: #E4E6E1;
+  --ink: #1A1A1A;
+  --green: #2E6B4F;
+  --grid: #D3D7D0;
+  --display: "IM Fell English SC", "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
+  --body: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
+}
+
+* { box-sizing: border-box; }
+
+html { background: var(--paper); color: var(--ink); }
+
+body {
+  margin: 0 auto;
+  max-width: 42rem;
+  padding: 2rem 1.25rem 3rem;
+  font-family: var(--body);
+  font-size: 1.125rem;
+  line-height: 1.6;
+}
+
+a { color: var(--green); text-underline-offset: 0.15em; }
+a:hover, a:focus { text-decoration-thickness: 2px; }
+
+h1, h2 { font-family: var(--display); font-weight: 400; line-height: 1.2; }
+h1 { font-size: 2.25rem; margin: 2rem 0 0.5rem; }
+h2 { font-size: 1.5rem; margin: 2.25rem 0 0.5rem; color: var(--green); }
+h3 { font-size: 1.125rem; margin: 1.5rem 0 0.25rem; }
+p, ul { margin: 0.75rem 0; }
+li { margin: 0.35rem 0; }
+
+/* The mark and the name, side by side */
+.lockup {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  color: var(--ink);
+  text-decoration: none;
+}
+.lockup img { width: 4.5rem; height: 4.5rem; flex: none; }
+.lockup .name { font-family: var(--display); font-size: 2rem; line-height: 1.1; display: block; }
+.lockup .tagline { font-family: var(--display); font-size: 1.05rem; color: var(--green); display: block; }
+
+.small .lockup img { width: 3rem; height: 3rem; }
+.small .lockup .name { font-size: 1.4rem; }
+
+header { border-bottom: 1px solid var(--grid); padding-bottom: 1.5rem; }
+
+.game { margin: 1rem 0; }
+.game h3 { font-family: var(--display); font-weight: 400; font-size: 1.4rem; margin: 0; }
+.button {
+  display: inline-block;
+  margin-top: 0.5rem;
+  padding: 0.5rem 1rem;
+  background: var(--green);
+  color: var(--paper);
+  font-family: var(--display);
+  text-decoration: none;
+  border-radius: 0.25rem;
+}
+.button:hover, .button:focus { background: var(--ink); }
+
+.note { color: #454545; font-size: 1rem; }
+
+footer {
+  margin-top: 3rem;
+  padding-top: 1.25rem;
+  border-top: 1px solid var(--grid);
+  font-size: 1rem;
+}
+footer p { margin: 0.25rem 0; }
+
+@media (max-width: 26rem) {
+  .lockup img { width: 3.5rem; height: 3.5rem; }
+  .lockup .name { font-size: 1.6rem; }
+  h1 { font-size: 1.9rem; }
+}
+
+/* Long code strings (package names, folder paths) wrap on narrow screens */
+code { overflow-wrap: anywhere; font-size: 0.9em; }
+body { overflow-wrap: break-word; }
