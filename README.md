@@ -6,7 +6,7 @@ Plain static files, no build step:
 
 | Path | What |
 | --- | --- |
-| `index.html` | Home page: the company, its games, contact |
+| `index.html` | Home page: the company and its games |
 | `privacy.html` | The privacy policy, at <https://eldritchplans.com/privacy> (linked from store listings and from the games) |
 | `404.html` | Page not found |
 | `assets/style.css` | The company look: paper `#E4E6E1`, ink `#1A1A1A`, green `#2E6B4F` |
